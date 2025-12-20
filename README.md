@@ -5,7 +5,7 @@ Luma provides data-based insights and learning assistance to support student suc
 
 
 ## Development phases
-You can find diagrams showing the different planned development phases here: [MVP](docs/MVP.md), [phase1](docs/phase1.md), [phase2](docs/phase2.md)
+You can find diagrams showing the different planned development phases here: [MVP](docs/diagrams/development%20phases/MVP.md), [phase1](docs/diagrams/development%20phasesphase1.md), [phase2](docs/diagrams/development%20phasesphase2.md)
 
 
 
