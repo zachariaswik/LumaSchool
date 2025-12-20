@@ -36,16 +36,20 @@ The core functionally will be using a monolith for the course and insights servi
 ### Component Breakdown
 
 ***Frontend***
+
 The frontend creates a comfortable user experience, which allow them to create and edit courses, and to generate data-insights from the insight service.
 
 ***Course Service***
+
 The course service integrates various external sources, which facilitates course creation, and course migration from other platforms.
 
 ***Insight Service***
+
 The insight service use external sources to generate student reports, and handle the their storage to a postgres database.
 
 
 ***Auth***
+
 The Auth service safely authenticate and give the correct authorizations to their users.
 
 
