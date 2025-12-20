@@ -14,7 +14,7 @@ flowchart LR
 
     %% Frontend
     subgraph Client[Frontend]
-        FE[Luma]:::frontend
+        FE[LumAcademy]:::frontend
     end
 
     FE --> GW

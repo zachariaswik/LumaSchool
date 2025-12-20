@@ -5,9 +5,9 @@
 
 Some functional requirements include:
 
-* Luma must allow teachers to create some version of a student profile report. 
-* Luma must allow students and teachers to be able to log in. 
-* Luma must allow teachers to create a course.
+* LumAcademy must allow teachers to create some version of a student profile report. 
+* LumAcademy must allow students and teachers to be able to log in. 
+* LumAcademy must allow teachers to create a course.
 
 
 ## Non-functional
@@ -16,7 +16,7 @@ Some non-functional requirements can be broken into smaller categories, and incl
 
 * **Scalability**
 
-    * The insights service must be able to process data for up to 10.000 concurrent students during finals week (when teachers correct tests). 
+    * The insights service must be able to process data for up to 10.000 concurrent students.
 
     We should create an Event queue which ensures that the insight service is not flooded.
 
