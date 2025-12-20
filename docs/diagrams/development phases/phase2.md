@@ -23,24 +23,24 @@ flowchart LR
     end
 
     teacher_FE & student_FE & admin_FE & parent_FE--> GW
-    GW@{ shape: circle, label: "Gateway"} --> AUTH & course & insights & classroom & messaging
+    GW@{ shape: circle, label: "Gateway"} --> AUTH & course & testsEventQueue & classroom & messaging
     %% Gateway + Services
     subgraph Internal[Internal Services]
         direction LR
         %% Main Services
         AUTH[[Auth]]:::auth --> uDB[(User Database)]:::auth
-        tests[[Test]]:::course --> insights
-        classroom[[Classroom]]:::course --> insights
+        tests[[Test]]:::course
+        classroom[[Classroom]]:::course
+        MLassistance[[MLassistance]]:::insights
+        profile[[Profile]]:::course --> uDB
+        course[[Course]]:::course
 
-        profile[[Profile]]:::course --> insights & uDB
-
-        course[[Course]]:::course --> insights[[Insights]]:::insights
-
-        insights --> iDB[(Insights DB)]:::insights
+        course & profile & tests--> EventQueue:::insights@{ shape: doc} --> insights & MLassistance
+        insights[[Insights]]:::insights --> iDB[(Insights DB)]:::insights
 
         messaging:::course --> messageDB[(messaging DB)]:::course
 
-        course & classroom --> MLassistance:::insights
+    
 
         tests & classroom & course & profile --> resultsDB[(results DB)]:::insights 
 

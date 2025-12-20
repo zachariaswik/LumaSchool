@@ -9,3 +9,7 @@ You can find diagrams showing the different planned development phases here: [MV
 
 
 
+## Requirements
+
+You can find all the requirements here: [requirements](docs/requirements.md)
+
