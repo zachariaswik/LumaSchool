@@ -5,7 +5,7 @@ Luma provides data-based insights and learning assistance to support student suc
 
 ## Project Overview
 
-We are setting out on our mission to offer a tool for teachers around the world to simultaneously make their job easier, and give them tools to create a meaningful impact on their students.
+We are setting out on our mission to offer a tool for teachers around the world to make their job easier, and simultaneously give them tools to create a meaningful impact on their students.
 
 You can find examples of some core user flows as sequence diagrams here: 
 * [createQuestion](docs/diagrams/sequenceDiagrams/createQuestion.md), [generateStats](docs/diagrams/sequenceDiagrams/generateStats.md), [login](docs/diagrams/sequenceDiagrams/login.md), [studentActivityLog](docs/diagrams/sequenceDiagrams/studentActivityLog.md)
