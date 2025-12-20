@@ -1,12 +1,10 @@
-Student Joins classroom
+Student enters a course
 
 ```mermaid
 sequenceDiagram
-    student ->>+ classroomService: userData
-    classroomService ->>+ AuthenicationService: userData
-    AuthenicationService ->>+ userDB: userData
-    userDB ->>- AuthenicationService: Success
-    AuthenicationService ->>- classroomService: Success
-    classroomService ->>- student: Success
+    student ->>+ CourseService: JWT
+    CourseService ->>+ userDB: userData
+    userDB ->>- CourseService: Success
+    CourseService ->>- student: Success
 ```
  
