@@ -31,3 +31,9 @@ You can find the architecture here:
 
 You can find the API design package here:
 * [APIdesign](docs/APIdesign.md)
+
+
+## Data Storage Model
+
+You can find the data storage model here:
+* [dataStorageModel](docs/dataStorageModel.md)
