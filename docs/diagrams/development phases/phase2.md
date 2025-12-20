@@ -23,7 +23,7 @@ flowchart LR
     end
 
     teacher_FE & student_FE & admin_FE & parent_FE--> GW
-    GW@{ shape: circle, label: "Gateway"} --> AUTH & course & testsEventQueue & classroom & messaging
+    GW@{ shape: circle, label: "Gateway"} --> AUTH & course & classroom & messaging & insights
     %% Gateway + Services
     subgraph Internal[Internal Services]
         direction LR
